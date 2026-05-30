@@ -1,0 +1,119 @@
+body {
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5),
+                        rgba(0,0,0,0.5)), url("aset/background.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.Genionoventa_Graduation {
+  animation: muncul 1s ease;
+}
+
+.plk {
+  animation: muncul 1s ease;
+  animation-delay: 0.5s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+  font-family: 'arial', sans-serif;
+  text-align: center;
+  color: white;
+  margin-left: 10vh;
+  margin-right: 10vh;
+   background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.plkj {
+  animation: muncul 1s ease;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+  font-family: 'arial', sans-serif;
+  text-align: center;
+  color: white;
+  margin-left: 10vh;
+  margin-right: 10vh;
+   background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.plj {
+  animation: muncul 1s ease;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+  font-family: 'arial', sans-serif;
+  text-align: center;
+  color: white;
+  margin-left: 10vh;
+  margin-right: 10vh;
+   background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+
+h1 {
+  text-align: center;
+  font-family: 'arial', sans-serif;
+  color: white;
+  margin-top: 5vh;
+  
+}
+
+.gallery-container {
+  animation: muncul 1s ease;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+  display: grid;
+  /* Ini bakal bikin 3 kolom yang ukurannya sama */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 15px; /* Jarak antar foto */
+  padding: 20px;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: 200px; /* Atur tinggi biar seragam */
+  object-fit: cover; /* Biar foto yang beda ukuran tetep cakep (ter-crop rapi) */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .plk, .plkj, .plj {
+    margin-left: 5vh;
+    margin-right: 5vh;
+    padding: 15px;
+    font-size: 14px;
+  }
+}
+@keyframes muncul {
+     from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
